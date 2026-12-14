@@ -1,0 +1,67 @@
+{
+  "results": [
+    {
+      "customer": {
+        "id": "1234567890",
+        "descriptive_name": "MorningCoffee Demo Account",
+        "currency_code": "USD",
+        "time_zone": "Asia/Kolkata"
+      },
+      "campaign": {
+        "id": "GOOGLE_CAMPAIGN_001",
+        "name": "Coffee Sales Search Campaign",
+        "status": "ENABLED",
+        "advertising_channel_type": "SEARCH"
+      },
+      "segments": {
+        "date": "2026-12-12"
+      },
+      "metrics": {
+        "impressions": 12000,
+        "clicks": 600,
+        "cost_micros": 180000000,
+        "ctr": 0.05,
+        "average_cpc": 300000,
+        "conversions": 3.0,
+        "conversions_value": 75.00,
+        "all_conversions": 4.0,
+        "all_conversions_value": 95.00,
+        "view_through_conversions": 1.0
+      }
+    },
+    {
+      "customer": {
+        "id": "1234567890",
+        "descriptive_name": "MorningCoffee Demo Account",
+        "currency_code": "USD",
+        "time_zone": "Asia/Kolkata"
+      },
+      "campaign": {
+        "id": "GOOGLE_CAMPAIGN_002",
+        "name": "Coffee Shopping Campaign",
+        "status": "ENABLED",
+        "advertising_channel_type": "SHOPPING"
+      },
+      "segments": {
+        "date": "2026-12-12"
+      },
+      "metrics": {
+        "impressions": 8000,
+        "clicks": 400,
+        "cost_micros": 120000000,
+        "ctr": 0.05,
+        "average_cpc": 300000,
+        "conversions": 2.0,
+        "conversions_value": 50.00,
+        "all_conversions": 3.0,
+        "all_conversions_value": 65.00,
+        "view_through_conversions": 1.0
+      }
+    }
+  ],
+  "field_metadata": {
+    "attribution_model": "GOOGLE_ADS_LAST_CLICK",
+    "click_through_conversion_window": "30_DAYS",
+    "view_through_conversion_window": "1_DAY"
+  }
+}
