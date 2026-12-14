@@ -14,8 +14,8 @@ ROOT = Path(__file__).resolve().parent
 RESPONSE_FILE = ROOT / "google_ads_response.json"
 GOOGLE_ADS_API_VERSION = os.environ.get("GOOGLE_ADS_API_VERSION", "v26")
 ACCESS_TOKEN = os.environ.get("GOOGLE_ADS_MOCK_ACCESS_TOKEN", "dev-google-ads-token")
-HOST = os.environ.get("GOOGLE_ADS_MOCK_HOST", "127.0.0.1")
-PORT = int(os.environ.get("GOOGLE_ADS_MOCK_PORT", "8002"))
+HOST = os.environ.get("GOOGLE_ADS_MOCK_HOST", "0.0.0.0")
+PORT = int(os.environ.get("PORT", os.environ.get("GOOGLE_ADS_MOCK_PORT", "8002")))
 SEARCH_PATH = re.compile(
     r"^/" + re.escape(GOOGLE_ADS_API_VERSION)
     + r"/customers/\d+/googleAds:search$"
@@ -94,5 +94,5 @@ if __name__ == "__main__":
         "Request: POST "
         f"/{GOOGLE_ADS_API_VERSION}/customers/1234567890/googleAds:search"
     )
-    print("Use 'dev-google-ads-token' unless GOOGLE_ADS_MOCK_ACCESS_TOKEN is set.")
+    print("Google Ads mock server started.")
     ThreadingHTTPServer((HOST, PORT), GoogleAdsMockHandler).serve_forever()
